@@ -1,0 +1,394 @@
+{
+    "categories": [
+        {
+            "filter_id": 1,
+            "name": "Home Appliances",
+            "products": [
+                {
+                    "product_id": 1001,
+                    "product_name": "Juicer Mixer Grinder",
+                    "imgSrc": "images/home appliances/Juicer Mixer Grinder.jpg",
+                    "price": 5000
+                },
+                {
+                    "product_id": 1002,
+                    "product_name": "Base Kitchen Set",
+                    "imgSrc": "images/home appliances/Base Kitchen Set.jpg",
+                    "price": 2500
+                },
+                {
+                    "product_id": 1003,
+                    "product_name": "2 Slice Toaster",
+                    "imgSrc": "images/home appliances/2 Slice Toaster.jpg",
+                    "price": 3000
+                },
+                {
+                    "product_id": 1004,
+                    "product_name": "Dry Iron",
+                    "imgSrc": "images/home appliances/Dry Iron.jpg",
+                    "price": 1200
+                },
+                {
+                    "product_id": 1005,
+                    "product_name": "Electric Kettle",
+                    "imgSrc": "images/home appliances/Electric Kettle.jpg",
+                    "price": 800
+                },
+                {
+                    "product_id": 1006,
+                    "product_name": "Oven Toaster",
+                    "imgSrc": "images/home appliances/Oven Toaster.jpg",
+                    "price": 6000
+                },
+                {
+                    "product_id": 1007,
+                    "product_name": "Juice Mixer",
+                    "imgSrc": "images/home appliances/Juice Mixer.jpg",
+                    "price": 2500
+                },
+                {
+                    "product_id": 1008,
+                    "product_name": "Hair Dryer",
+                    "imgSrc": "images/home appliances/Hair Dryer.jpg",
+                    "price": 1400
+                },
+                {
+                    "product_id": 1009,
+                    "product_name": "Electric Toothbrush",
+                    "imgSrc": "images/home appliances/Electric Toothbrush.jpg",
+                    "price": 900
+                },
+                {
+                    "product_id": 1010,
+                    "product_name": "Beard Trimmer",
+                    "imgSrc": "images/home appliances/Beard Trimmer.jpg",
+                    "price": 600
+                },
+                {
+                    "product_id": 1011,
+                    "product_name": "Vaccum Cleaner",
+                    "imgSrc": "images/home appliances/Vaccum Cleaner.jpg",
+                    "price": 1800
+                },
+                {
+                    "product_id": 1012,
+                    "product_name": "Water Heater",
+                    "imgSrc": "images/home appliances/Water Heater.jpg",
+                    "price": 4000
+                }
+            ]
+        },
+        {
+            "filter_id": 2,
+            "name":"Mens Wear",
+            "products": [
+                {   
+                    "product_id": 1101,
+                    "product_name": "Casual Shirt",
+                    "imgSrc": "images/clothes/mens/Casual Shirt.jpg",
+                    "price": 800
+                },
+                {
+                    "product_id": 1102,
+                    "product_name": "Beach Shirt",
+                    "imgSrc": "images/clothes/mens/Summer Beach Shirt.jpg",
+                    "price": 950
+                },
+                {
+                    "product_id": 1103,
+                    "product_name": "Jogger Track Pant",
+                    "imgSrc": "images/clothes/mens/Jogger Track Pant.jpg",
+                    "price": 700
+                },
+                {
+                    "product_id": 1104,
+                    "product_name": "Super Hero Hoodie",
+                    "imgSrc": "images/clothes/mens/Super Hero Hoodie.jpg",
+                    "price": 450
+                },
+                {
+                    "product_id": 1105,
+                    "product_name": "T-Shirt",
+                    "imgSrc": "images/clothes/mens/Drop Shoulder T-Shirt.jpg",
+                    "price": 300
+                },
+                {
+                    "product_id": 1106,
+                    "product_name": "Cotton Shorts",
+                    "imgSrc": "images/clothes/mens/Cotton Shorts.jpg",
+                    "price": 220
+                },
+                {
+                    "product_id": 1107,
+                    "product_name": "Blazer",
+                    "imgSrc": "images/clothes/mens/Blazer.jpg",
+                    "price": 1100
+                },
+                {
+                    "product_id": 1108,
+                    "product_name": "Polyester Jacket",
+                    "imgSrc": "images/clothes/mens/Polyester Jacket.jpg",
+                    "price": 950
+                },
+                {
+                    "product_id": 1109,
+                    "product_name": "Sleeveless",
+                    "imgSrc": "images/clothes/mens/Sleeveless.jpg",
+                    "price": 180
+                },
+                {
+                    "product_id": 1110,
+                    "product_name": "Wedding Suit",
+                    "imgSrc": "images/clothes/mens/Wedding Suit.jpg",
+                    "price": 2800
+                },
+                {
+                    "product_id": 1111,
+                    "product_name": "Cotton Cardigan",
+                    "imgSrc": "images/clothes/mens/Cotton Cardigan.jpg",
+                    "price": 980
+                },
+                {
+                    "product_id": 1112,
+                    "product_name": "BaseBall Cap",
+                    "imgSrc": "images/clothes/mens/BaseBall Cap.jpg",
+                    "price": 110
+                }
+            ]
+        },
+        {
+            "filter_id": 3,
+            "name":"Womens Wear",
+            "products": [
+                {
+                    "product_id": 1201,
+                    "product_name": "Banarasi Silk Saree",
+                    "imgSrc": "images/clothes/womens/Banarasi Silk Saree.jpg",
+                    "price": 1500
+                },
+                {
+                    "product_id": 1202,
+                    "product_name": "Kurta",
+                    "imgSrc": "images/clothes/womens/Kurta.jpg",
+                    "price": 500
+                },
+                {
+                    "product_id": 1203,
+                    "product_name": "Embroidery Salwar",
+                    "imgSrc": "images/clothes/womens/Embroidery Salwar.jpg",
+                    "price": 1200
+                },
+                {
+                    "product_id": 1204,
+                    "product_name": "Anarkali Kurta",
+                    "imgSrc": "images/clothes/womens/Anarkali Kurta.jpg",
+                    "price": 900
+                },
+                {
+                    "product_id": 1205,
+                    "product_name": "Cotton Kurta",
+                    "imgSrc": "images/clothes/womens/Cotton Kurta.jpg",
+                    "price": 450
+                },
+                {
+                    "product_id": 1206,
+                    "product_name": "Flare Gown Dress",
+                    "imgSrc": "images/clothes/womens/Flare Gown Dress.jpg",
+                    "price": 1700
+                },
+                {
+                    "product_id": 1207,
+                    "product_name": "Western Dress",
+                    "imgSrc": "images/clothes/womens/Western Dress.jpg",
+                    "price": 850
+                },
+                {
+                    "product_id": 1208,
+                    "product_name": "Kanjivaram Saree",
+                    "imgSrc": "images/clothes/womens/Kanjivaram Saree.jpg",
+                    "price": 500
+                },
+                {
+                    "product_id": 1209,
+                    "product_name": "Plain Hoodie",
+                    "imgSrc": "images/clothes/womens/Plain Hoodie.jpg",
+                    "price": 510
+                },
+                {
+                    "product_id": 1210,
+                    "product_name": "Evening Gown",
+                    "imgSrc": "images/clothes/womens/Evening Gown.jpg",
+                    "price": 1500
+                },
+                {
+                    "product_id": 1211,
+                    "product_name": "Trendy Outfit",
+                    "imgSrc": "images/clothes/womens/Trendy Outfit.jpg",
+                    "price": 1800
+                },
+                {
+                    "product_id": 1212,
+                    "product_name": "Pattu Saree",
+                    "imgSrc": "images/clothes/womens/Pattu Saree.jpg",
+                    "price": 1600
+                }
+            ]
+        },
+        {
+            "filter_id": 4,
+            "name":"Foods",
+            "products": [
+                {
+                    "product_id": 1301,
+                    "product_name": "Ambur Biriyani",
+                    "imgSrc": "images/foods/Ambur Biriyani.jpg",
+                    "price": 250
+                },
+                {
+                    "product_id": 1302,
+                    "product_name": "South Indian Food",
+                    "imgSrc": "images/foods/South Indian Food.jpg",
+                    "price": 110
+                },
+                {
+                    "product_id": 1303,
+                    "product_name": "Ramen Noodle Soup",
+                    "imgSrc": "images/foods/Ramen Noodle Soup.jpg",
+                    "price": 340
+                },
+                {
+                    "product_id": 1304,
+                    "product_name": "Cheese Pizza",
+                    "imgSrc": "images/foods/Homemade Cheese Pizza.jpg",
+                    "price": 220
+                },
+                {
+                    "product_id": 1305,
+                    "product_name": "Delicacies",
+                    "imgSrc": "images/foods/International Delicacies.jpg",
+                    "price": 490
+                },
+                {
+                    "product_id": 1306,
+                    "product_name": "North Indian Thali",
+                    "imgSrc": "images/foods/North Indian Thali.jpg",
+                    "price": 290
+                },
+                {
+                    "product_id": 1307,
+                    "product_name": "Chicken Fried Rice",
+                    "imgSrc": "images/foods/Chicken Fried Rice.png",
+                    "price": 120
+                },
+                {
+                    "product_id": 1308,
+                    "product_name": "Tacos",
+                    "imgSrc": "images/foods/Tacos.webp",
+                    "price": 90
+                },
+                {
+                    "product_id": 1309,
+                    "product_name": "Sushi",
+                    "imgSrc": "images/foods/Sushi.jpg",
+                    "price": 270
+                },
+                {
+                    "product_id": 1310,
+                    "product_name": "Lasagna Pasta",
+                    "imgSrc": "images/foods/Lasagna Pasta.png",
+                    "price": 250
+                },
+                {
+                    "product_id": 1311,
+                    "product_name": "Chicken Tikka",
+                    "imgSrc": "images/foods/Chicken Tikka Masala.jpg",
+                    "price": 160
+                },
+                {
+                    "product_id": 1312,
+                    "product_name": "Hamburgers",
+                    "imgSrc": "images/foods/Hamburgers.jpg",
+                    "price": 180
+                }
+            ]
+        },
+        {
+            "filter_id": 5,
+            "name":"Books",
+            "products": [
+                {
+                    "product_id": 1401,
+                    "product_name": "Cry Or Die",
+                    "imgSrc": "images/books/Cry Or Die.jpg",
+                    "price": 349
+                },
+                {
+                    "product_id": 1402,
+                    "product_name": "Emotions",
+                    "imgSrc": "images/books/Master Your Emotions.jpg",
+                    "price": 299
+                },
+                {
+                    "product_id": 1403,
+                    "product_name": "Don't Believe",
+                    "imgSrc": "images/books/Don't Believe Everything.jpg",
+                    "price": 249
+                },
+                {
+                    "product_id": 1404,
+                    "product_name": "Brain Games",
+                    "imgSrc": "images/books/Brain Games.jpg",
+                    "price": 199
+                },
+                {
+                    "product_id": 1405,
+                    "product_name": "Came From Space",
+                    "imgSrc": "images/books/Came From Space.jpg",
+                    "price": 149
+                },
+                {
+                    "product_id": 1406,
+                    "product_name": "The Last Kids",
+                    "imgSrc": "images/books/The Last Kids.jpg",
+                    "price": 99
+                },
+                {
+                    "product_id": 1407,
+                    "product_name": "Lord Rings",
+                    "imgSrc": "images/books/Lord Rings.jpg",
+                    "price": 449
+                },
+                {
+                    "product_id": 1408,
+                    "product_name": "Bounty Hunter",
+                    "imgSrc": "images/books/Bounty Hunter.jpg",
+                    "price": 199
+                },
+                {
+                    "product_id": 1409,
+                    "product_name": "Battle Ground",
+                    "imgSrc": "images/books/Battle Ground.jpg",
+                    "price": 159
+                },
+                {
+                    "product_id": 1410,
+                    "product_name": "Game of Death",
+                    "imgSrc": "images/books/Game of Death.jpg",
+                    "price": 129
+                },
+                {
+                    "product_id": 1411,
+                    "product_name": "Empire Of Gold",
+                    "imgSrc": "images/books/Empire Of Gold.jpg",
+                    "price": 289
+                },
+                {
+                    "product_id": 1412,
+                    "product_name": "Raavan",
+                    "imgSrc": "images/books/Raavan.jpg",
+                    "price": 249
+                }
+            ]
+        }
+    ]
+}

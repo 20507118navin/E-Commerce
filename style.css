@@ -1,0 +1,247 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Amazon Ember', 'Roboto', Arial, sans-serif;
+}
+
+/* Header */
+header {
+    width: 100%;
+    height: 150px;
+    background-image: url(images/img/ban2.png);
+    background-size: cover;
+    background-position: 10% 10%;
+    color: white;
+    text-align: center;
+    align-content: center;
+}
+
+/* Navbar 1 */
+#form1 input {
+    border-radius: 25px 0 0 25px;
+}
+
+#form1 button {
+    border-radius: 0 25px 25px 0;
+}
+
+/* Navbar 2 */
+.c-b {
+    color: black;
+}
+
+.bor-b {
+    border: 2px solid transparent;
+    border-radius: 5px;
+    transition: border-color 0.3s, color 0.3s;
+}
+
+.bor-b:hover,
+.active {
+    border-color: black;
+    color: black;
+}
+
+.bor-bg {
+    background-color: black;
+    border: 2px solid rgba(0, 0, 0, 0.01);
+    border-radius: 5px;
+    color: white;
+}
+
+.bor-bg:hover {
+    background-color: rgba(0, 0, 0, 0.764);
+    color: white;
+}
+
+.navbar-brand {
+    font-size: 1rem !important;
+}
+
+.navbar-toggler {
+    font-size: 1rem !important;
+}
+
+/* Carousel */
+.main-carousel img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Product Grids */
+.product-grids {
+    margin: 40px 2% 20px 2%;
+
+}
+
+.product-card {
+    margin-bottom: 30px;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.card-img-top {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.product-card .card-body {
+    padding: 20px;
+}
+
+.product-card .price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #1a0709ff;
+}
+
+.card-body .btn {
+    border-radius: 25px;
+    padding: 4px 10px;
+}
+
+/* cart page */
+.table {
+    text-align: center;
+    margin-top: 20px;
+}
+
+th {
+    width: 16.6%;
+}
+
+.tr-css {
+    border-bottom: 2px solid rgba(0, 0, 0, 0.448);
+}
+
+td {
+    align-content: center;
+}
+
+.table-bordered th,
+.table-bordered td {
+    border: 2px solid black !important;
+}
+
+.w-credit {
+    width: 30%;
+}
+
+.custom-border {
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.input-css {
+    border-color: black !important;
+}
+
+/* max-width: 576px range(0 to 576)
+   min-width: 576px range(576 to infinity) 
+*/
+
+@media screen and (max-width: 576px) {
+    header h1 {
+        font-size: 1.8rem !important;
+    }
+
+    header p {
+        font-size: 0.8rem !important;
+    }
+
+    .brand img {
+        margin-right: 2px !important;
+    }
+
+    #form1 {
+        margin-top: 5px;
+        width: 90% !important;
+    }
+
+    #form1 input {
+        font-size: 0.8rem !important;
+    }
+
+    #form1 button {
+        height: 33.2px;
+    }
+
+    .carousel-item img {
+        height: 200px;
+    }
+
+    .w-credit {
+        width: 60%;
+    }
+
+}
+
+@media screen and (max-width:426px) {
+    .w-credit {
+        width: 80%;
+    }
+}
+
+@media screen and (min-width: 576px) and (max-width:992px) {
+    .w-credit {
+        width: 50% !important;
+    }
+}
+
+@media screen and (min-width:576px)and (max-width:767px) {
+    #form1 {
+        margin-top: 5px;
+        width: 90% !important;
+    }
+}
+
+@media screen and (min-width: 576px) {
+    .carousel-item img {
+        height: 250px;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .carousel-item img {
+        height: 300px;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .carousel-item img {
+        height: 400px;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .carousel-item img {
+        height: 500px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .bor-b {
+        border: none !important;
+    }
+
+    .bor-b:hover {
+        font-weight: bold;
+    }
+}
